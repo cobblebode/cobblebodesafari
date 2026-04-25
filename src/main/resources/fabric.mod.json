@@ -1,0 +1,24 @@
+{
+  "schemaVersion": 1,
+  "id": "cobblebode_safari_entry",
+  "version": "${version}",
+  "name": "CobbleBode Safari Dungeon Entry",
+  "description": "Ticket-based dungeon entry bridge for CobbleSafari.",
+  "authors": ["CobbleBode"],
+  "contact": {},
+  "license": "ARR",
+  "environment": "*",
+  "entrypoints": {
+    "main": [
+      "com.cobblebode.safarientry.CobbleBodeSafariEntry"
+    ]
+  },
+  "depends": {
+    "fabricloader": ">=0.16.0",
+    "minecraft": "1.21.1",
+    "fabric-api": "*"
+  },
+  "suggests": {
+    "cobblesafari": "*"
+  }
+}
